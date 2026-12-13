@@ -13,7 +13,7 @@ Browser app for designing 3D-printable LED name signs. No backend: geometry runs
 
 ## Run locally
 
-Needs Node.js 20 or newer.
+Needs Node.js 22.
 
     npm install
     npm run dev          # open the printed http://localhost:5173 URL
