@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "skipLibCheck": true,
+    "outDir": ".test-build",
+    "rootDir": "src/geometry",
+    "lib": ["ES2022", "DOM"],
+    "types": []
+  },
+  "include": ["src/geometry/*.ts"],
+  "exclude": ["src/geometry/worker.ts", "src/geometry/client.ts"]
+}
